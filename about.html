@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About - Visit Pokhara</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1a5c6b",
+              "primary-dark": "#14475a",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .hero-placeholder {
+        background: linear-gradient(
+          135deg,
+          #1a5c6b 0%,
+          #2a7d8e 40%,
+          #4a9aaa 70%,
+          #c8d8dc 100%
+        );
+      }
+    </style>
+  </head>
+  <body
+    class="bg-white text-gray-800 font-sans flex flex-col min-h-screen"
+    data-page="about"
+  >
+    <div id="site-header"></div>
+
+    <main class="flex-1">
+      <section
+        class="hero-placeholder relative overflow-hidden"
+        style="min-height: 260px"
+      >
+        <img
+          src="about-banner.png"
+          alt="About Hero Image"
+          class="absolute md:block hidden inset-0 w-full h-full object-contain"
+          id="hero-img"
+        />
+        <div class="relative z-10 max-w-7xl mx-auto px-6 py-16">
+          <h1 class="text-3xl md:text-4xl font-bold text-white mb-3 max-w-md">
+            About Page
+          </h1>
+          <p class="text-white/90 text-base max-w-sm leading-relaxed">
+            Technical details for platform methodology<br />and data integrity
+            standards
+          </p>
+        </div>
+      </section>
+
+      <div class="max-w-7xl mx-auto px-6 py-12 space-y-16">
+        <div
+          class="flex flex-col md:flex-row md:items-center gap-10 items-start"
+        >
+          <div class="md:w-1/2">
+            <div
+              class="bg-[#c8d8dc] rounded-2xl overflow-hidden"
+              style="height: 300px"
+            >
+              <img
+                src="about-1.png"
+                alt="Colorful boats on Phewa Lake"
+                class="w-full h-full"
+                onerror="this.parentElement.style.background = '#c8d8dc'"
+              />
+            </div>
+          </div>
+          <div class="md:w-1/2">
+            <h2 class="text-xl font-bold text-[#1a5c6b] mb-4">
+              What is Visit Pokhara?
+            </h2>
+            <p
+              class="text-sm font-medium text-gray-700 leading-relaxed text-justify"
+            >
+              Welcome to Visit Pokhara, your dedicated logistical data hub for
+              navigating the Gandaki region. Unlike traditional tourism
+              platforms, our mission is not to sell a destination, but to equip
+              domestic and international travelers with precise, verifiable, and
+              highly actionable technical logistics. We bypass the standard
+              travel blogs, opinion pieces, and promotional marketing to deliver
+              raw, unfiltered operational data. Whether you are an independent
+              trekker, a commercial tour organizer, or a first-time visitor, our
+              platform serves as a reliable, noise-free utility designed to
+              streamline your journey from planning to execution.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="flex flex-col md:flex-row-reverse md:items-center gap-10 items-start"
+        >
+          <div class="md:w-1/2">
+            <div
+              class="bg-[#c8d8dc] rounded-2xl overflow-hidden"
+              style="height: 300px"
+            >
+              <img
+                src="about-2.png"
+                alt="Machhapuchhre peak view"
+                class="w-full h-full object-cover"
+                onerror="this.parentElement.style.background = '#c8d8dc'"
+              />
+            </div>
+          </div>
+          <div class="md:w-1/2">
+            <h2 class="text-xl font-bold text-[#1a5c6b] mb-4">
+              Initiative Objectives
+            </h2>
+            <p
+              class="text-sm text-gray-700 font-medium leading-relaxed text-justify"
+            >
+              The primary objective of Visit Pokhara is to systematically
+              eliminate the ambiguity and fragmentation often found in regional
+              travel information by establishing a centralized, high-fidelity
+              data repository for the Gandaki region. Our core focus is to
+              replace contradictory forum advice, promotional noise, and
+              outdated guides with a single, verified source of truth. By
+              stripping away commercial influence and subjective narratives,
+              this initiative ensures that critical logistics like
+              administrative compliance, permit fees, and infrastructure updates
+              are transparent, standardized, and immediately accessible, thereby
+              drastically reducing the time and energy travelers spend
+              cross-referencing conflicting reports.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="flex flex-col md:flex-row md:items-center gap-10 items-start"
+        >
+          <div class="md:w-1/2">
+            <div
+              class="bg-[#c8d8dc] rounded-2xl overflow-hidden"
+              style="height: 300px"
+            >
+              <img
+                src="about-3.png"
+                alt="Rice terraces in Nepal"
+                class="w-full h-full object-cover"
+                onerror="this.parentElement.style.background = '#c8d8dc'"
+              />
+            </div>
+          </div>
+          <div class="md:w-1/2">
+            <h2 class="text-xl font-bold text-[#1a5c6b] mb-4">
+              Data Integrity and Updates
+            </h2>
+            <p
+              class="text-sm text-gray-700 font-medium leading-relaxed text-justify"
+            >
+              Our operation relies on a strictly evidence-based, rigorous
+              approach to content management and information verification.
+              Technical workflows, transportation schedules, and regulatory
+              frameworks are updated periodically through direct communication
+              with local authorities, transport syndicates, and administrative
+              bodies to reflect real-time regional changes. We systematically
+              cross-reference ground-level infrastructure realities against
+              official government mandates, deliberately filtering out hearsay,
+              crowd-sourced speculation, and outdated regional documentation.
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="components.js"></script>
+  </body>
+</html>

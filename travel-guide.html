@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Guide - Visit Pokhara</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1a5c6b",
+              "primary-dark": "#14475a",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .hero-placeholder {
+        background: linear-gradient(
+          135deg,
+          #1a5c6b 0%,
+          #2a7d8e 40%,
+          #4a9aaa 70%,
+          #c8d8dc 100%
+        );
+      }
+    </style>
+  </head>
+  <body
+    class="bg-white text-gray-800 font-sans flex flex-col min-h-screen"
+    data-page="travel-guide"
+  >
+    <div id="site-header"></div>
+
+    <main class="flex-1">
+      <section
+        class="hero-placeholder relative overflow-hidden"
+        style="min-height: 260px"
+      >
+        <img
+          src="travel-guide-banner.png"
+          alt="Travel Guide Hero Image"
+          class="absolute md:block hidden inset-0 w-full h-full object-contain"
+          id="hero-img"
+        />
+        <div class="relative z-10 max-w-7xl mx-auto px-6 py-16">
+          <h1 class="text-3xl md:text-4xl font-bold text-white mb-3 max-w-md">
+            Travel Guide
+          </h1>
+          <p class="text-white/90 text-base max-w-sm leading-relaxed">
+            Standardized logistical information for<br />regional navigation and
+            entry
+          </p>
+        </div>
+      </section>
+
+      <div class="max-w-7xl mx-auto px-6 py-10 space-y-12">
+        <section>
+          <h2 class="text-xl font-bold text-gray-900 mb-1">
+            Visa Requirements Overview
+          </h2>
+          <p class="text-sm text-gray-500 mb-6">
+            Understand Nepal visa rules at a glance
+          </p>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="border border-gray-200 rounded p-5">
+              <h3 class="font-semibold text-[#1a5c6b] mb-2 text-sm">
+                No Visa Needed
+              </h3>
+              <p class="text-sm text-gray-600 leading-relaxed">
+                Indian citizens can enter Nepal with a valid passport or
+                Election Commission-issued Voter ID.
+              </p>
+            </div>
+
+            <div class="border border-gray-200 rounded p-5">
+              <h3 class="font-semibold text-[#1a5c6b] mb-2 text-sm">
+                Visa on Arrival
+              </h3>
+              <p class="text-sm text-gray-600 leading-relaxed">
+                Most visitors can get a tourist visa on arrival at major entry
+                points like Kathmandu and Pokhara airports.
+              </p>
+            </div>
+
+            <div class="border border-gray-200 rounded p-5">
+              <h3 class="font-semibold text-[#1a5c6b] mb-2 text-sm">
+                Free Visa on Arrival
+              </h3>
+              <p class="text-sm text-gray-600 leading-relaxed">
+                Citizens from SAARC (excluding Afghanistan), China, Pakistan and
+                Maldives qualify for a free visa on arrival.
+              </p>
+            </div>
+
+            <div class="border border-gray-200 rounded p-5">
+              <h3 class="font-semibold text-[#1a5c6b] mb-2 text-sm">
+                Apply Before Travel
+              </h3>
+              <p class="text-sm text-gray-600 leading-relaxed">
+                Travelers from Afghanistan, Cameroon, Eswatini, Ethiopia, Ghana,
+                Iran, Iraq, Liberia, Nigeria, Palestine, Somalia, Syria, and
+                Zimbabwe must secure a visa from a Nepalese embassy before
+                arrival.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <div class="flex items-center justify-between mb-1">
+            <h2 class="text-xl font-bold text-gray-900">Travel Essentials</h2>
+            <button
+              id="toggle-essentials"
+              class="text-sm text-gray-400 hover:text-gray-600 transition-colors"
+            >
+              v
+            </button>
+          </div>
+          <p class="text-sm text-gray-500 mb-6">
+            Essential tips for planning your visit to Pokhara
+          </p>
+
+          <div
+            id="essentials-content"
+            class="grid grid-cols-1 md:grid-cols-2 gap-4"
+          >
+            <div class="bg-[#E7E8EA] rounded p-5">
+              <h3 class="font-semibold text-gray-800 mb-3 text-sm">
+                Best Time to Visit
+              </h3>
+              <ul class="text-sm text-gray-600 space-y-1">
+                <li>
+                  Visit in Spring (March-May) or Autumn (September-November)
+                </li>
+                <li>These months offer the clearest mountain views</li>
+                <li>Expect ideal weather for trekking and city tours</li>
+              </ul>
+            </div>
+
+            <div class="bg-[#E7E8EA] rounded p-5">
+              <h3 class="font-semibold text-gray-800 mb-3 text-sm">Currency</h3>
+              <ul class="text-sm text-gray-600 space-y-1">
+                <li>The Nepalese Rupee is the standard local tender</li>
+                <li>Carry physical cash for smaller markets and rural areas</li>
+                <li>Major city venues accept cards and digital payments</li>
+              </ul>
+            </div>
+
+            <div class="bg-[#E7E8EA] rounded p-5">
+              <h3 class="font-semibold text-gray-800 mb-3 text-sm">
+                Connectivity
+              </h3>
+              <ul class="text-sm text-gray-600 space-y-1">
+                <li>
+                  Mobile network coverage is excellent throughout the city
+                </li>
+                <li>You can rely on fast 4G and 5G data services</li>
+                <li>Staying connected while you explore is easy</li>
+                <li>
+                  Purchase a local SIM card upon arrival for the best rates
+                </li>
+              </ul>
+            </div>
+
+            <div class="bg-[#E7E8EA] rounded p-5">
+              <h3 class="font-semibold text-gray-800 mb-3 text-sm">
+                Local Etiquette
+              </h3>
+              <ul class="text-sm text-gray-600 space-y-1">
+                <li>Dress modestly when visiting temples or rural villages</li>
+                <li>
+                  Always ask for permission before taking photographs of locals
+                </li>
+                <li>
+                  Remove your shoes before entering homes or religious sites
+                </li>
+                <li>
+                  Respect local customs to ensure a smooth and welcoming trip
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="text-xl font-bold text-gray-900 mb-1">How to Get Here</h2>
+          <p class="text-sm text-gray-500 mb-6">
+            Complete transportation options to reach Pokhara
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="border border-gray-200 rounded p-5">
+              <div class="flex justify-between items-start mb-3">
+                <h3 class="font-semibold text-[#1a5c6b] text-sm">By Air</h3>
+                <span class="text-xs text-gray-500">Cost: $55-75</span>
+              </div>
+              <ul class="text-sm text-[#1a5c6b] space-y-1">
+                <li>Pokhara International Airport</li>
+                <li>25-minute flight from Kathmandu</li>
+                <li>Daily flights available every day</li>
+              </ul>
+            </div>
+
+            <div class="border border-gray-200 rounded p-5">
+              <div class="flex justify-between items-start mb-3">
+                <h3 class="font-semibold text-[#1a5c6b] text-sm">By Bus</h3>
+                <span class="text-xs text-gray-500">Cost: $8-15</span>
+              </div>
+              <ul class="text-sm text-[#1a5c6b] space-y-1">
+                <li>6-7 hours from Kathmandu</li>
+                <li>Luxury and standard bus options</li>
+                <li>Scenic and direct mountain route</li>
+              </ul>
+            </div>
+
+            <div class="border border-gray-200 rounded p-5">
+              <div class="flex justify-between items-start mb-3">
+                <h3 class="font-semibold text-[#1a5c6b] text-sm">By Car</h3>
+                <span class="text-xs text-gray-500">Cost: $50-80</span>
+              </div>
+              <ul class="text-sm text-[#1a5c6b] space-y-1">
+                <li>Rental car or private driver</li>
+                <li>Maximum comfort and flexibility</li>
+                <li>Private hire for custom travel</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="components.js"></script>
+    <script>
+      const toggleBtn = document.getElementById("toggle-essentials");
+      const essentialsContent = document.getElementById("essentials-content");
+      let collapsed = false;
+      toggleBtn.addEventListener("click", () => {
+        collapsed = !collapsed;
+        essentialsContent.style.display = collapsed ? "none" : "";
+        toggleBtn.textContent = collapsed ? ">" : "v";
+      });
+    </script>
+  </body>
+</html>

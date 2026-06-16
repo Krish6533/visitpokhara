@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Destinations - Visit Pokhara</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1a5c6b",
+              "primary-dark": "#14475a",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .hero-placeholder {
+        background: linear-gradient(
+          135deg,
+          #1a5c6b 0%,
+          #2a7d8e 40%,
+          #4a9aaa 70%,
+          #c8d8dc 100%
+        );
+      }
+    </style>
+  </head>
+  <body
+    class="bg-white text-gray-800 font-sans flex flex-col min-h-screen"
+    data-page="destinations"
+  >
+    <div id="site-header"></div>
+
+    <main class="flex-1">
+      <section
+        class="hero-placeholder relative overflow-hidden"
+        style="min-height: 260px"
+      >
+        <img
+          src="destination-banner.png"
+          alt="Destinations Banner"
+          class="absolute md:block hidden inset-0 w-full h-full object-contain"
+          id="hero-img"
+        />
+        <div class="relative z-10 max-w-7xl mx-auto px-6 py-16">
+          <h1 class="text-3xl md:text-4xl font-bold text-white mb-3 max-w-md">
+            Destinations in Pokhara
+          </h1>
+          <p class="text-white/90 text-base max-w-sm leading-relaxed">
+            Catalog of geographical points of interest<br />near Pokhara
+          </p>
+        </div>
+      </section>
+
+      <section class="max-w-7xl mx-auto px-6 py-10">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div
+            class="rounded overflow-hidden shadow-sm border border-gray-100 hover:shadow-md transition-shadow"
+          >
+            <div
+              class="bg-[#c8d8dc] w-full h-48 flex items-center justify-center"
+            >
+              <img
+                src="phewa-lake.png"
+                alt="Phewa Lake"
+                class="w-full h-full object-cover"
+                onerror="
+                  this.parentElement.innerHTML =
+                    '<span class=\'text-gray-400 text-xs\'>Image</span>'
+                "
+              />
+            </div>
+            <div class="bg-[#1a5c6b] text-white px-3 py-2">
+              <p class="font-semibold text-sm">Phewa Lake</p>
+              <p class="text-xs text-white/80">Lakeside</p>
+            </div>
+          </div>
+
+          <div
+            class="rounded overflow-hidden shadow-sm border border-gray-100 hover:shadow-md transition-shadow"
+          >
+            <div
+              class="bg-[#c8d8dc] w-full h-48 flex items-center justify-center"
+            >
+              <img
+                src="world-peace-pagoda.png"
+                alt="World Peace Pagoda"
+                class="w-full h-full object-cover"
+                onerror="
+                  this.parentElement.innerHTML =
+                    '<span class=\'text-gray-400 text-xs\'>Image</span>'
+                "
+              />
+            </div>
+            <div class="bg-[#1a5c6b] text-white px-3 py-2">
+              <p class="font-semibold text-sm">World Peace Pagoda</p>
+              <p class="text-xs text-white/80">Chhorepatan</p>
+            </div>
+          </div>
+
+          <div
+            class="rounded overflow-hidden shadow-sm border border-gray-100 hover:shadow-md transition-shadow"
+          >
+            <div
+              class="bg-[#c8d8dc] w-full h-48 flex items-center justify-center"
+            >
+              <img
+                src="devi's-fall.png"
+                alt="Devi's Fall"
+                class="w-full h-full object-cover"
+                onerror="
+                  this.parentElement.innerHTML =
+                    '<span class=\'text-gray-400 text-xs\'>Image</span>'
+                "
+              />
+            </div>
+            <div class="bg-[#1a5c6b] text-white px-3 py-2">
+              <p class="font-semibold text-sm">Devi's Fall</p>
+              <p class="text-xs text-white/80">Chhorepatan</p>
+            </div>
+          </div>
+
+          <div
+            class="rounded overflow-hidden shadow-sm border border-gray-100 hover:shadow-md transition-shadow"
+          >
+            <div
+              class="bg-[#c8d8dc] w-full h-48 flex items-center justify-center"
+            >
+              <img
+                src="sarangkot-viewpoint.png"
+                alt="Sarangkot Viewpoint"
+                class="w-full h-full object-cover"
+                onerror="
+                  this.parentElement.innerHTML =
+                    '<span class=\'text-gray-400 text-xs\'>Image</span>'
+                "
+              />
+            </div>
+            <div class="bg-[#1a5c6b] text-white px-3 py-2">
+              <p class="font-semibold text-sm">Sarangkot Viewpoint</p>
+              <p class="text-xs text-white/80">Sarangkot</p>
+            </div>
+          </div>
+
+          <div
+            class="rounded overflow-hidden shadow-sm border border-gray-100 hover:shadow-md transition-shadow"
+          >
+            <div
+              class="bg-[#c8d8dc] w-full h-48 flex items-center justify-center"
+            >
+              <img
+                src="pumdikot-shiva-statue.png"
+                alt="Pumdikot Shiva Statue"
+                class="w-full h-full object-cover"
+                onerror="
+                  this.parentElement.innerHTML =
+                    '<span class=\'text-gray-400 text-xs\'>Image</span>'
+                "
+              />
+            </div>
+            <div class="bg-[#1a5c6b] text-white px-3 py-2">
+              <p class="font-semibold text-sm">Pumdikot Shiva Statue</p>
+              <p class="text-xs text-white/80">Pumdikot</p>
+            </div>
+          </div>
+
+          <div
+            class="rounded overflow-hidden shadow-sm border border-gray-100 hover:shadow-md transition-shadow"
+          >
+            <div
+              class="bg-[#c8d8dc] w-full h-48 flex items-center justify-center"
+            >
+              <img
+                src="international-mountain-museum.png"
+                alt="International Mountain Museum"
+                class="w-full h-full object-cover"
+                onerror="
+                  this.parentElement.innerHTML =
+                    '<span class=\'text-gray-400 text-xs\'>Image</span>'
+                "
+              />
+            </div>
+            <div class="bg-[#1a5c6b] text-white px-3 py-2">
+              <p class="font-semibold text-sm">International Mountain Museum</p>
+              <p class="text-xs text-white/80">Ratopairo</p>
+            </div>
+          </div>
+
+          <div
+            class="rounded overflow-hidden shadow-sm border border-gray-100 hover:shadow-md transition-shadow"
+          >
+            <div
+              class="bg-[#c8d8dc] w-full h-48 flex items-center justify-center"
+            >
+              <img
+                src="bindhabasini-temple.png"
+                alt="Bindhabasini Temple"
+                class="w-full h-full object-cover"
+                onerror="
+                  this.parentElement.innerHTML =
+                    '<span class=\'text-gray-400 text-xs\'>Image</span>'
+                "
+              />
+            </div>
+            <div class="bg-[#1a5c6b] text-white px-3 py-2">
+              <p class="font-semibold text-sm">Bindhabasini Temple</p>
+              <p class="text-xs text-white/80">Bindhabasini</p>
+            </div>
+          </div>
+
+          <div
+            class="rounded overflow-hidden shadow-sm border border-gray-100 hover:shadow-md transition-shadow"
+          >
+            <div
+              class="bg-[#c8d8dc] w-full h-48 flex items-center justify-center"
+            >
+              <img
+                src="tal-barahi-temple.png"
+                alt="Tal Barahi Temple"
+                class="w-full h-full object-cover"
+                onerror="
+                  this.parentElement.innerHTML =
+                    '<span class=\'text-gray-400 text-xs\'>Image</span>'
+                "
+              />
+            </div>
+            <div class="bg-[#1a5c6b] text-white px-3 py-2">
+              <p class="font-semibold text-sm">Tal Barahi Temple</p>
+              <p class="text-xs text-white/80">Lakeside</p>
+            </div>
+          </div>
+
+          <div
+            class="rounded overflow-hidden shadow-sm border border-gray-100 hover:shadow-md transition-shadow"
+          >
+            <div
+              class="bg-[#c8d8dc] w-full h-48 flex items-center justify-center"
+            >
+              <img
+                src="gupteshwor-mahadev-cave.png"
+                alt="Gupteshwor Mahadev Cave"
+                class="w-full h-full object-cover"
+                onerror="
+                  this.parentElement.innerHTML =
+                    '<span class=\'text-gray-400 text-xs\'>Image</span>'
+                "
+              />
+            </div>
+            <div class="bg-[#1a5c6b] text-white px-3 py-2">
+              <p class="font-semibold text-sm">Gupteshwor Mahadev Cave</p>
+              <p class="text-xs text-white/80">Chhorepatan</p>
+            </div>
+          </div>
+
+          <div
+            class="rounded overflow-hidden shadow-sm border border-gray-100 hover:shadow-md transition-shadow"
+          >
+            <div
+              class="bg-[#c8d8dc] w-full h-48 flex items-center justify-center"
+            >
+              <img
+                src="bat-cave.png"
+                alt="Bat Cave"
+                class="w-full h-full object-cover"
+                onerror="
+                  this.parentElement.innerHTML =
+                    '<span class=\'text-gray-400 text-xs\'>Image</span>'
+                "
+              />
+            </div>
+            <div class="bg-[#1a5c6b] text-white px-3 py-2">
+              <p class="font-semibold text-sm">Bat Cave</p>
+              <p class="text-xs text-white/80">Batulechaur</p>
+            </div>
+          </div>
+
+          <div
+            class="rounded overflow-hidden shadow-sm border border-gray-100 hover:shadow-md transition-shadow"
+          >
+            <div
+              class="bg-[#c8d8dc] w-full h-48 flex items-center justify-center"
+            >
+              <img
+                src="ghandruk-village.png"
+                alt="Ghandruk Village"
+                class="w-full h-full object-cover"
+                onerror="
+                  this.parentElement.innerHTML =
+                    '<span class=\'text-gray-400 text-xs\'>Image</span>'
+                "
+              />
+            </div>
+            <div class="bg-[#1a5c6b] text-white px-3 py-2">
+              <p class="font-semibold text-sm">Ghandruk Village</p>
+              <p class="text-xs text-white/80">Ghandruk</p>
+            </div>
+          </div>
+
+          <div
+            class="rounded overflow-hidden shadow-sm border border-gray-100 hover:shadow-md transition-shadow"
+          >
+            <div
+              class="bg-[#c8d8dc] w-full h-48 flex items-center justify-center"
+            >
+              <img
+                src="dhampus-village.png"
+                alt="Dhampus Village"
+                class="w-full h-full object-cover"
+                onerror="
+                  this.parentElement.innerHTML =
+                    '<span class=\'text-gray-400 text-xs\'>Image</span>'
+                "
+              />
+            </div>
+            <div class="bg-[#1a5c6b] text-white px-3 py-2">
+              <p class="font-semibold text-sm">Dhampus Village</p>
+              <p class="text-xs text-white/80">Dhampus</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="components.js"></script>
+  </body>
+</html>
